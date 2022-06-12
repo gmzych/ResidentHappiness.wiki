@@ -13,3 +13,6 @@ uzupelnic
 ### Tabele wymiarów
 ***
 uzupelnic
+
+### Struktura logiczna bazy danych
+***
