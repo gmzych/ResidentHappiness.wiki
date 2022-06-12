@@ -1,6 +1,6 @@
 
 ***
-Praca zaliczeniowa pt. **System Business Intelligence do analizy wpływu wybranych czynników na zadowolenie mieszkańców**
+Praca zaliczeniowa pt. **„System Business Intelligence do analizy wpływu wybranych czynników na zadowolenie mieszkańców”**
 ***
 
 
