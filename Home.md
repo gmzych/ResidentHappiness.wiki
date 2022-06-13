@@ -8,7 +8,6 @@
 
 
 
-***
 * **Autor**: Michał Zych
 * **Przedmiot**: „Projekt inżynierski”
 * **Rodzaj**: projekt zaliczeniowy
