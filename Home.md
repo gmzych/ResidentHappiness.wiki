@@ -9,6 +9,6 @@
 
 ***
 * **Autor**: Michał Zych
-* **Przedmiot**: „Projekt inżynierski”
-* **Rodzaj**: projekt zaliczeniowy
+* **Przedmiot**: „Projekt inżynierski” P1/P2/P3
+* **Rodzaj**: Projekt inżynierski 
 
