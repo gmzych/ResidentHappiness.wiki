@@ -9,6 +9,6 @@
 
 ***
 * **Autor**: Michał Zych
-* **Przedmiot**: „Projekt inżynierski” P1/P2/P3
+* **Przedmiot**: „Projekt inżynierski” - P1/P2/P3
 * **Rodzaj**: Projekt inżynierski 
 
