@@ -1,4 +1,4 @@
-### Wymagania sprzętowe oprogramowania
+### Wymagania systemowe
 ***
 
 Poniżej zostały zamieszczone wymagania systemowe dla oprogramowania potrzebnego do pracy nad projektem.
